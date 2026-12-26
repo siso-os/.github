@@ -1,0 +1,28 @@
+name: Profile CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-profile:
+    runs-on: ubuntu-latest
+    env:
+      TZ: UTC
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check profile README
+        run: python3 scripts/check-profile.py
+      - name: Run profile checker planted-bug tests
+        run: python3 -m unittest discover -s scripts -v
