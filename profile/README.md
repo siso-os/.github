@@ -1,19 +1,37 @@
 <a href="https://www.sisolabs.space/ecosystem/"><picture><source media="(max-width: 600px)" srcset="https://www.sisolabs.space/ecosystem/zoom/siso-phone.svg"><img src="https://www.sisolabs.space/ecosystem/zoom/siso.svg" width="100%" alt="The seven parts SISO builds with, each making the others better. Then a slow zoom out to a dot for every industry: one day, a system for every kind of business."></picture></a>
 
-<h1 align="center">Small tools. One big job.</h1>
+<h1 align="center">Agency OS &amp; SISO Open Tools</h1>
 
-<p align="center">Agents are going to run a lot of the world's businesses. They'll need software that's right, tools they can trust,<br>
-and somewhere to look things up. We build those parts, in the open where we can, and each one makes the others better.<br>
-<b>The aim: any business says how it works, and gets a system of its own.</b></p>
+<p align="center"><b>Agency OS</b> is the business operating system SISO Labs builds and runs in production: workspace, tables, docs, calendar, chat, sheets, orders, money, files, people and uptime monitoring — paired with the open-source OS tools underneath it.</p>
 
 <p align="center">
-  <a href="https://www.sisolabs.space">Website</a> ·
-  <a href="https://www.sisolabs.space/ecosystem/">See how it all fits</a> ·
+  <strong><a href="https://business-os-kit.siso-show.pages.dev/workspace?as=agency">Open the Sample Agency</a></strong> ·
+  <strong><a href="https://business-os.sisolabs.space/#flows">Watch 9 Workflows &amp; 63 Screens</a></strong> ·
+  <strong><a href="https://www.sisolabs.space/ecosystem/">Architecture</a></strong>
+</p>
+
+<p align="center">
+  <a href="https://business-os.sisolabs.space/">Agency OS</a> ·
+  <a href="https://www.sisolabs.space">SISO Labs</a> ·
   <a href="https://www.youtube.com/@SISOAGENCY">YouTube</a> ·
   <a href="https://www.instagram.com/siso">Instagram</a> ·
   <a href="https://uk.linkedin.com/in/shaan-sisodia-a10ba0194">LinkedIn</a> ·
   hello@sisolabs.space
 </p>
+
+## Flagship OS stack
+
+Every active core repository behind **Agency OS** and our coding-agent fleet, with its live site and source code:
+
+| Tool | Repository | Live site | What it does |
+|---|---|---|---|
+| **Bedrock** | [siso-ecosystem](https://github.com/siso-os/siso-ecosystem) | [bedrock.sisolabs.space](https://bedrock.sisolabs.space/) | 126 hard software engineering questions, the best answer to each, and checks that hold your project to them. |
+| **Disk OS** | [siso-disk-os](https://github.com/siso-os/siso-disk-os) | [disk-os.sisolabs.space](https://disk-os.sisolabs.space/) | Stops parallel coding agents from filling and wrecking your disk: millisecond space view, safe cleanup, and 24-hour undo on Linux and macOS. |
+| **Task OS** | [siso-task-os](https://github.com/siso-os/siso-task-os) | [task-os.sisolabs.space](https://task-os.sisolabs.space/) | Finds the work that got lost in your chats with agents: reads chats, GitHub and plans, checks what was finished, and shows what is left. |
+| **Fleet** | [siso-fleet](https://github.com/siso-os/siso-fleet) | [README & quickstart](https://github.com/siso-os/siso-fleet#readme) | Open-source fleet control plane: file leases, routing checks, code graph, lifecycle hooks, and portable Rust/Python/Node CLI checks. |
+| **WhatsApp Link** | [siso-whatsapp-link](https://github.com/siso-os/siso-whatsapp-link) | [sisolabs.space/agent-base/whatsapp-link](https://www.sisolabs.space/agent-base/whatsapp-link/) | Scan one QR code and your agents can read and answer WhatsApp locally with a daily send cap. |
+| **Agent Stack** | [siso-agent-stack](https://github.com/siso-os/siso-agent-stack) | [agents.sisolabs.space](https://agents.sisolabs.space/) | The instructions, skills and tools SISO gives its coding agents. One command puts them in your project. |
+| **UI Bank** | [siso-ui-bank](https://github.com/siso-os/siso-ui-bank) | [ui.sisolabs.space/looks](https://ui.sisolabs.space/looks) | Describe a business screen in a few lines and get a finished one, in any of 133 looks. |
 
 ## The main parts
 
@@ -27,7 +45,7 @@ and somewhere to look things up. We build those parts, in the open where we can,
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/siso-os/siso-agent-stack"><img src="https://raw.githubusercontent.com/siso-os/siso-agent-stack/HEAD/.github/assets/agent-kit.webp" alt="The agent stack we run every day: a command is typed, and four parts drop into place on a board."></a>
-<h3><a href="https://github.com/siso-os/siso-agent-stack">Agent Kit</a></h3>
+<h3><a href="https://github.com/siso-os/siso-agent-stack">Agent Stack</a></h3>
 <b>Makes the agents good.</b> The instructions, skills and tools our own agents use, put into your project with one command.<br>
 <a href="https://agents.sisolabs.space/">Site</a> · <a href="https://github.com/siso-os/siso-agent-stack">Code</a> · <a href="https://www.sisolabs.space/ecosystem/zoom/#siso-agent-stack">What it's for</a>
 </td>
@@ -129,12 +147,11 @@ A living sky war drawn entirely in code: floating islands, a city under siege an
 | [siso-agent-playbook-public](https://github.com/siso-os/siso-agent-playbook-public) | Repeatable multi-agent operating scenarios: how to run a fleet of agents under a budget |
 | [siso-project-os](https://github.com/siso-os/siso-project-os) | An agent-first operating system for one project |
 | [jev-agent-skills](https://github.com/siso-os/jev-agent-skills) | A conservative second opinion for your agent, as portable skills |
-| [siso-librarian](https://github.com/siso-os/siso-librarian) | The standing agent that kept the Great Library growing |
 | [siso-evidence-engines](https://github.com/siso-os/siso-evidence-engines) | Source-grounded engines that turn reading into knowledge, principles and ideas |
 | [siso-unsolveable-mathematics](https://github.com/siso-os/siso-unsolveable-mathematics) | Agents working open Erdős problems in the open |
 
 </details>
 
-Every repo's page says what it does today, what it becomes at 100 times the size, and the impossible job behind it. [See them all](https://www.sisolabs.space/ecosystem/zoom/).
+Every repo's page says how to run it, where it fits in Agency OS, and where it is heading. [See how all the parts fit together](https://www.sisolabs.space/ecosystem/zoom/).
 
-Everything here is MIT licensed, except the software list, which is CC BY 4.0. Use it, fork it, make it better than ours.
+Core tools in this organisation are MIT-licensed, and the public software list is CC BY 4.0. Individual repositories may use other licences — check each repository's own `LICENSE` file before use.
