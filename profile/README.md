@@ -29,10 +29,10 @@ Bedrock splits into two independent kernels (code and machine), giving four non-
 
 | Domain | Flagship Repository | Status | Scope & Verified Proof |
 |---|---|---|---|
-| **Bedrock (Code Kernel)** | [siso-os/siso-ecosystem](https://github.com/siso-os/siso-ecosystem) *(transitioning into clean [siso-os/bedrock](https://github.com/siso-os))* | `v3.34.2` · MIT | Deterministic static, mutation, formal, and UI verification gates. |
-| **Bedrock Machine (Machine Kernel)** | [siso-os/bedrock-machine](https://github.com/siso-os/bedrock-machine) | **LIVE** · MIT | Disk pressure safety, 24h quarantine undo, and crash-safe signed release receiver for Linux & macOS (`727` Linux / `730` macOS CI tests green). |
+| **Bedrock (Code Kernel)** | [siso-os/siso-ecosystem](https://github.com/siso-os/siso-ecosystem) *(transitioning into clean [siso-os/bedrock](https://github.com/siso-os))* | `v3.38.2` · MIT | Deterministic static, mutation, formal, and UI verification gates. |
+| **Bedrock Machine (Machine Kernel)** | [siso-os/bedrock-machine](https://github.com/siso-os/bedrock-machine) | **LIVE** · MIT | Disk pressure safety, 24h quarantine undo, and crash-safe signed release receiver for Linux & macOS (`803` Linux / `806` macOS CI tests green). |
 | **Agent OS** | [siso-os/agent-os](https://github.com/siso-os/agent-os) | **LIVE** · MIT | Multi-agent fleet control plane, file leases, hooks, Task OS, session intelligence, token metering, and zero-polling merge lander (never ships to client production). |
-| **Great Library** | [siso-os/great-library](https://github.com/siso-os/great-library) | **LIVE** · MIT | Build-time public knowledge shelf: strict permissive MIT UI Hub, People Graph, Book Library, Declassified Records, and God Questions (`19/20` discovery queries within `15k` tokens, `719` median tokens). |
+| **Great Library** | [siso-os/great-library](https://github.com/siso-os/great-library) | **LIVE** · MIT | Build-time public knowledge shelf: strict permissive MIT UI Hub, People Graph, Book Library, Declassified Records, and God Questions (`20/20` discovery queries within `15k` tokens, `930` median tokens). |
 | **Agency OS** | `siso-os/agency-os` *(live preview: [agency-os.sisolabs.space](https://agency-os.sisolabs.space/))* | **Consolidating** · MIT core | Self-hosted business operating system (workspace, orders, money, files, people, approvals) running independently on client hardware with zero Agent OS or Great Library runtime dependency. |
 
 ## Architecture Law
@@ -61,7 +61,7 @@ Earlier standalone repositories remain publicly readable for continuity and git 
 | Flagship | Consolidated Standalone Repositories |
 |---|---|
 | **[bedrock-machine](https://github.com/siso-os/bedrock-machine)** | [siso-disk-os](https://github.com/siso-os/siso-disk-os) |
-| **[agent-os](https://github.com/siso-os/agent-os)** | [siso-agent-hooks](https://github.com/siso-os/siso-agent-hooks), [siso-session-intelligence](https://github.com/siso-os/siso-session-intelligence), [siso-voice](https://github.com/siso-os/siso-voice), [siso-task-os](https://github.com/siso-os/siso-task-os), [siso-fleet](https://github.com/siso-os/siso-fleet), [siso-token-lifetime](https://github.com/siso-os/siso-token-lifetime), [siso-whatsapp-link](https://github.com/siso-os/siso-whatsapp-link), [siso-agent-stack](https://github.com/siso-os/siso-agent-stack) |
+| **[agent-os](https://github.com/siso-os/agent-os)** | [siso-agent-hooks](https://github.com/siso-os/siso-agent-hooks), [siso-session-intelligence](https://github.com/siso-os/siso-session-intelligence), [siso-voice](https://github.com/siso-os/siso-voice), [siso-agent-integrations](https://github.com/siso-os/siso-agent-integrations), [siso-task-os](https://github.com/siso-os/siso-task-os), [siso-fleet](https://github.com/siso-os/siso-fleet), [siso-token-lifetime](https://github.com/siso-os/siso-token-lifetime), [siso-agent-stack](https://github.com/siso-os/siso-agent-stack) |
 | **[great-library](https://github.com/siso-os/great-library)** | [siso-ui-bank](https://github.com/siso-os/siso-ui-bank), [siso-people-graph](https://github.com/siso-os/siso-people-graph), [siso-book-library](https://github.com/siso-os/siso-book-library), [siso-declassified-records](https://github.com/siso-os/siso-declassified-records) |
 
 </details>
